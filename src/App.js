@@ -36,7 +36,7 @@ function App() {
   const handleSubmit = async (e) => {
     e.preventDefault();
 
-    const BASE_URL = "https://ead-lab-g2uz.onrender.com/";
+    const BASE_URL = "https://ead-lab-g2uz.onrender.com";
 
     try {
       const res = await fetch(`${BASE_URL}/submit`, {
